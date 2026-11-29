@@ -248,7 +248,7 @@
 ## 2025
 
 <details>
-<summary>共计 1075 篇文章</summary>
+<summary>共计 1074 篇文章</summary>
 
 - 12-31 [五运六气离合篇第五十一](https://acuherb.xyz/posts/waijing-51/ "2025-12-31 12:50:52")
 - 12-30 [三才并论篇第五十](https://acuherb.xyz/posts/waijing-50/ "2025-12-30 17:10:52")
@@ -387,7 +387,6 @@
 - 07-20 [针灸治症：妇科疾病与孕产调理](https://acuherb.xyz/posts/zhenjiu-6-10/ "2025-07-20 11:45:00")
 - 07-20 [针灸治症：腹痛、盲肠炎、痔疮、妇科与助孕](https://acuherb.xyz/posts/zhenjiu-6-9/ "2025-07-20 11:20:00")
 - 07-20 [针灸治症：血症、消渴、痞块与肝结石](https://acuherb.xyz/posts/zhenjiu-6-8/ "2025-07-20 10:56:00")
-- 07-20 [针灸治症：胆结石、肝病、脾肿大与胃病治疗](https://acuherb.xyz/posts/zhenjiu-6-7/ "2025-07-20 10:39:00")
 - 07-20 [针灸治症：乳癌分期治疗与肺积水灸法](https://acuherb.xyz/posts/zhenjiu-6-6/ "2025-07-20 10:15:00")
 - 07-20 [针灸治症：肺积水、胸肋积水与心脏病](https://acuherb.xyz/posts/zhenjiu-6-5/ "2025-07-20 09:54:00")
 - 07-20 [针灸治症：肺症虚实、内伤气乱、癫痫、肺癌、肺痨](https://acuherb.xyz/posts/zhenjiu-6-4/ "2025-07-20 09:22:00")
