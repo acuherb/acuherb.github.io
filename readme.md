@@ -9,8 +9,8 @@
 <details open>
 <summary>共计 233 篇文章</summary>
 
-- 11-29 [中寒门七则：寒直中脏腑，独温命门](https://acuherb.xyz/posts/002-zhonghanmen/ "2026-11-29 10:00:00")
-- 11-28 [伤寒门四十三则：辨邪之来路去路，不泥传经日数](https://acuherb.xyz/posts/001-shanghanmen/ "2026-11-28 09:30:00")
+- 11-29 [中寒门七则](https://acuherb.xyz/posts/002-zhonghanmen/ "2026-11-29 10:00:00")
+- 11-28 [伤寒门四十三则](https://acuherb.xyz/posts/001-shanghanmen/ "2026-11-28 09:30:00")
 - 11-16 [阴阳相合：男女结合背后的经络气血运行图](https://acuherb.xyz/posts/yihua-13-yinyangxianghe/ "2026-11-16 10:20:52")
 - 09-26 [学习导读](https://acuherb.xyz/posts/study-guide/ "2026-09-26 10:15:00")
 - 07-08 [跋](https://acuherb.xyz/posts/7-1-ba/ "2026-07-08 15:11:52")
