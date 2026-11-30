@@ -2,7 +2,7 @@
 
 > 这里不仅是我研习中医经典的私人书斋，更是一处致力于 “观照经典以明医理，颐养身心以扶正气” 的清净之地。
 
-共计 1308 篇文章 by [Acuherb](https://acuherb.xyz/).
+共计 1314 篇文章 by [Acuherb](https://acuherb.xyz/).
 
 ## 2026
 
@@ -248,7 +248,7 @@
 ## 2025
 
 <details>
-<summary>共计 1075 篇文章</summary>
+<summary>共计 1081 篇文章</summary>
 
 - 12-31 [五运六气离合篇第五十一](https://acuherb.xyz/posts/waijing-51/ "2025-12-31 12:50:52")
 - 12-30 [三才并论篇第五十](https://acuherb.xyz/posts/waijing-50/ "2025-12-30 17:10:52")
@@ -382,7 +382,13 @@
 - 07-24 [小针解第三：法人](https://acuherb.xyz/posts/lingshu-03/ "2025-07-24 12:12:22")
 - 07-23 [本输第二：法地](https://acuherb.xyz/posts/lingshu-02/ "2025-07-23 11:15:22")
 - 07-22 [九针十二原第一：法天](https://acuherb.xyz/posts/lingshu-01/ "2025-07-22 10:14:22")
-- 07-20 [耳针与奇穴临床应用](https://acuherb.xyz/posts/zhenjiu-6-12/ "2025-07-20 14:50:00")
+- 07-20 [针灸治症：皮肤病、透针手法与眼科答疑](https://acuherb.xyz/posts/zhenjiu-6-18/ "2025-07-20 18:00:00")
+- 07-20 [针灸治症：手法疗程、癫痫狂与标本缓急](https://acuherb.xyz/posts/zhenjiu-6-17/ "2025-07-20 17:30:00")
+- 07-20 [针灸治症：保养、急症与疑难杂症答疑](https://acuherb.xyz/posts/zhenjiu-6-16/ "2025-07-20 17:00:00")
+- 07-20 [针灸治症：痛症伤科与内科法则答疑](https://acuherb.xyz/posts/zhenjiu-6-15/ "2025-07-20 16:30:00")
+- 07-20 [针灸治症：背痛、梦游与杂症答疑](https://acuherb.xyz/posts/zhenjiu-6-14/ "2025-07-20 16:00:00")
+- 07-20 [针灸治症：回阳九针与十三鬼穴](https://acuherb.xyz/posts/zhenjiu-6-13/ "2025-07-20 15:20:00")
+- 07-20 [针灸治症：耳针与奇穴临床应用](https://acuherb.xyz/posts/zhenjiu-6-12/ "2025-07-20 14:50:00")
 - 07-20 [灵龟八法与子午流注临床应用](https://acuherb.xyz/posts/zhenjiu-6-11/ "2025-07-20 12:20:00")
 - 07-20 [针灸治症：妇科疾病与孕产调理](https://acuherb.xyz/posts/zhenjiu-6-10/ "2025-07-20 11:45:00")
 - 07-20 [针灸治症：腹痛、盲肠炎、奔豚症、痔疮、前列腺、妇科与助孕](https://acuherb.xyz/posts/zhenjiu-6-9/ "2025-07-20 11:20:00")
