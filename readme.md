@@ -2,13 +2,14 @@
 
 > 这里不仅是我研习中医经典的私人书斋，更是一处致力于 “观照经典以明医理，颐养身心以扶正气” 的清净之地。
 
-共计 1314 篇文章 by [Acuherb](https://acuherb.xyz/).
+共计 1315 篇文章 by [Acuherb](https://acuherb.xyz/).
 
 ## 2026
 
 <details open>
-<summary>共计 233 篇文章</summary>
+<summary>共计 234 篇文章</summary>
 
+- 12-01 [中风门二十五则](https://acuherb.xyz/posts/003-zhongfengmen/ "2026-12-01 10:00:00")
 - 11-29 [中寒门七则](https://acuherb.xyz/posts/002-zhonghanmen/ "2026-11-29 10:00:00")
 - 11-28 [伤寒门四十三则](https://acuherb.xyz/posts/001-shanghanmen/ "2026-11-28 09:30:00")
 - 11-16 [阴阳相合：男女结合背后的经络气血运行图](https://acuherb.xyz/posts/yihua-13-yinyangxianghe/ "2026-11-16 10:20:52")
