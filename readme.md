@@ -2,13 +2,15 @@
 
 > 这里不仅是我研习中医经典的私人书斋，更是一处致力于 “观照经典以明医理，颐养身心以扶正气” 的清净之地。
 
-共计 1319 篇文章 by [Acuherb](https://acuherb.xyz/).
+共计 1321 篇文章 by [Acuherb](https://acuherb.xyz/).
 
 ## 2026
 
 <details open>
-<summary>共计 238 篇文章</summary>
+<summary>共计 240 篇文章</summary>
 
+- 12-07 [腰痛门六则](https://acuherb.xyz/posts/009-yaotongmen/ "2026-12-07 10:00:00")
+- 12-06 [腹痛门六则](https://acuherb.xyz/posts/008-futongmen/ "2026-12-06 10:00:00")
 - 12-05 [头痛门六则](https://acuherb.xyz/posts/007-toutongmen/ "2026-12-05 10:00:00")
 - 12-04 [胁痛门五则](https://acuherb.xyz/posts/006-xietongmen/ "2026-12-04 10:00:00")
 - 12-03 [心痛门六则](https://acuherb.xyz/posts/005-xintongmen/ "2026-12-03 10:00:00")
