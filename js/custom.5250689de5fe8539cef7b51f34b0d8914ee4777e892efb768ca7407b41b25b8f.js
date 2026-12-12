@@ -359,11 +359,21 @@ function initPostRefPreview() {
     popover.style.top = `${top}px`;
   };
 
+  const resolvePostHref = (href) => {
+    try {
+      const url = new URL(href, window.location.origin);
+      if (url.origin !== window.location.origin || !url.pathname.startsWith('/posts/')) return null;
+      return url.pathname + url.search + url.hash;
+    } catch (error) {
+      return null;
+    }
+  };
+
   const show = (link) => {
     clearTimeout(hideTimer);
     current = link;
-    const href = link.getAttribute('href');
-    if (!href || !href.startsWith('/posts/')) return;
+    const href = resolvePostHref(link.getAttribute('href'));
+    if (!href) return;
 
     title.textContent = link.textContent.trim();
     open.href = href;
