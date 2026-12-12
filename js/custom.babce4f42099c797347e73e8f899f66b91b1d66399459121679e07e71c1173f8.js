@@ -313,7 +313,23 @@ function initPostRefPreview() {
   if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
   if (window.innerWidth < POST_REF_PREVIEW.minWidth) return;
 
-  const links = Array.from(document.querySelectorAll('a.post-preview-ref'));
+  const resolvePostHref = (href) => {
+    try {
+      const url = new URL(href, window.location.origin);
+      if (url.origin !== window.location.origin || !url.pathname.startsWith('/posts/')) return null;
+      return url.pathname + url.search + url.hash;
+    } catch (error) {
+      return null;
+    }
+  };
+
+  const scope = document.querySelector('#content') || document.querySelector('article.page .content') || document;
+  const links = Array.from(scope.querySelectorAll('a[href]')).filter((link) => {
+    const href = resolvePostHref(link.getAttribute('href'));
+    if (!href) return false;
+    link.classList.add('post-preview-ref');
+    return true;
+  });
   if (!links.length) return;
 
   const popover = document.createElement('div');
@@ -357,16 +373,6 @@ function initPostRefPreview() {
     popover.style.height = `${height}px`;
     popover.style.left = `${left}px`;
     popover.style.top = `${top}px`;
-  };
-
-  const resolvePostHref = (href) => {
-    try {
-      const url = new URL(href, window.location.origin);
-      if (url.origin !== window.location.origin || !url.pathname.startsWith('/posts/')) return null;
-      return url.pathname + url.search + url.hash;
-    } catch (error) {
-      return null;
-    }
   };
 
   const show = (link) => {
