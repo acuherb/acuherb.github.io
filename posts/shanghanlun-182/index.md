@@ -45,7 +45,7 @@
 
 > [!TIP]**脏结汤方**
 >
-> [柴胡](/posts/31-zihu/)五钱 | [白朮](/posts/25-baizhu/)五钱 | [茯苓](/posts/98-fuling/)五钱 | [炮附](/posts/264-fuzi/)三钱 | [生附](/posts/264-fuzi/)一枚
+> [柴胡](/posts/31-zihu/)五钱 | [白朮](/posts/25-baizhu/)五钱 | [茯苓](/posts/98-fuling/)五钱 | [附子](/posts/264-fuzi/)炮三钱 | [附子](/posts/264-fuzi/)生一枚
 
 主方在此，其余需临证视情况而定。
 
