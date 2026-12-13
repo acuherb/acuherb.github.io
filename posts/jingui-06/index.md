@@ -951,7 +951,7 @@
 
 > [!TIP]**八味肾气丸方**  [见妇人杂病](https://acuherb.xyz/posts/jingui-22/#-%e9%97%ae%e6%9b%b0%e5%a6%87%e4%ba%ba%e7%97%85%e9%a3%ae%e9%a3%9f%e5%a6%82%e6%95%85%e7%83%a6%e7%83%ad%e4%b8%8d%e5%be%97%e5%8d%a7%e8%80%8c%e5%8f%8d%e5%80%9a%e6%81%af%e8%80%85%e4%bd%95%e4%b9%9f%e5%b8%88%e6%9b%b0%e6%ad%a4%e5%90%8d%e8%bd%ac%e8%83%9e%e4%b8%8d%e5%be%97%e6%ba%ba%e4%b9%9f%e4%bb%a5%e8%83%9e%e7%b3%bb%e4%ba%86%e6%88%be%e6%95%85%e8%87%b4%e6%ad%a4%e7%97%85%e4%bd%86%e5%bd%93%e5%88%a9%e5%b0%8f%e4%be%bf%e5%88%99%e6%84%88%e8%82%be%e6%b0%94%e4%b8%b8%e4%b8%bb%e4%b9%8b)
 >
-> 干地黄八两 | 山药、山茱萸各四两 | 泽泻、丹皮、茯苓各三两 | 桂枝一两 | 附子一枚，炮
+> [干地黄](/posts/24-gandihuang/)八两 | [山药](/posts/36-shuyu/)、[山茱萸](/posts/214-shanzhuyu/)各四两 | [泽泻](/posts/38-zexie/)丹皮[茯苓](/posts/98-fuling/)各三两 | [桂枝](/posts/92-mugui/)一两 | [附子](/posts/264-fuzi/)一枚，炮
 >>
 > 上八味，末之炼蜜和丸，梧子大，酒下十五丸，加至二十丸，日再服。
 

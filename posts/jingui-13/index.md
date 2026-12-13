@@ -784,7 +784,7 @@
 
 > [!TIP]**白虎加人参汤方**  [见暍病](https://acuherb.xyz/posts/jingui-02/#%e5%a4%aa%e9%98%b3%e4%b8%ad%e7%83%ad%e8%80%85%e6%9a%8d%e6%98%af%e4%b9%9f%e6%b1%97%e5%87%ba%e6%81%b6%e5%af%92%e8%ba%ab%e7%83%ad%e8%80%8c%e6%b8%b4%e7%99%bd%e8%99%8e%e5%8a%a0%e4%ba%ba%e5%8f%82%e6%b1%a4%e4%b8%bb%e4%b9%8b)
 >
-> 知母六两 | 生石膏一斤，碎 | 甘草二两，炙 | 粳米六合 | 人参三两
+> [知母](/posts/171-zhimu/)六两 | 生石膏一斤，碎 | [甘草](/posts/23-gancao/)二两，炙 | [粳米](/posts/16-jingmi/)六合 | [人参](/posts/21-renshen/)三两
 >>
 > 上五味，以水一斗，煮米熟，汤成去滓，温服一升，日三服。
 

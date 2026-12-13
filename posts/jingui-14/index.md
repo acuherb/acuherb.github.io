@@ -1029,7 +1029,7 @@ flowchart TD
 
 > [!TIP]**防己黄耆汤方**  [见湿病](https://acuherb.xyz/posts/jingui-02/#%e9%a3%8e%e6%b9%bf%e8%84%89%e6%b5%ae%e8%ba%ab%e9%87%8d%e6%b1%97%e5%87%ba%e6%81%b6%e9%a3%8e%e8%80%85%e9%98%b2%e5%b7%b1%e9%bb%84%e8%80%86%e6%b1%a4%e4%b8%bb%e4%b9%8b)
 >
-> 防己一两 | 黄耆一两 | 白术五钱 | 炙甘草五钱
+> [防己](/posts/194-fangji/)一两 | [黄耆](/posts/58-huangqi/)一两 | [白术](/posts/25-baizhu/)五钱 | [甘草](/posts/23-gancao/)炙五钱
 >>
 > 腹痛者加芍药。同样的，短气者我们加麻黄，诸如此类。有咳嗽加点杏仁。
 
