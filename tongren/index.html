@@ -78,14 +78,41 @@ function openKb(href){
     Promise.resolve(pending).catch(function(){}).then(function(){setTimeout(go,80)});
   } else go();
 }
+function closeDetailCard(a){
+  var box=a;
+  while(box && box!==document.body){
+    var buttons=box.querySelectorAll('button[aria-label="关闭"],button[aria-label="關閉"]');
+    for(var i=0;i<buttons.length;i++){
+      if(/(^|\s)w-8(\s|$)/.test(buttons[i].className)){buttons[i].click();return}
+    }
+    box=box.parentElement;
+  }
+}
 document.addEventListener('click',function(e){
   var a=e.target.closest && e.target.closest('a');
   if(!a) return;
   var href=a.getAttribute('href')||'';
-  if(href.indexOf('/kb/acupuncture/')>=0){e.preventDefault();e.stopPropagation();openKb(href)}
+  if(href.indexOf('/kb/acupuncture/')>=0){e.preventDefault();e.stopPropagation();closeDetailCard(a);openKb(href)}
 },true);
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#local-theme-toggle button'))setTimeout(postTheme,60)},true);
 frame.addEventListener('load',postTheme);
+if(window.matchMedia&&window.matchMedia('(hover:none) and (pointer:coarse)').matches){
+  var snapTimer=null,snapLock=false;
+  function snapToSection(){
+    var limit=section.offsetTop;
+    if(!limit) return;
+    var y=window.scrollY,target=y<limit/2?0:limit;
+    if(Math.abs(y-target)<8) return;
+    snapLock=true;
+    window.scrollTo({top:target,behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+    setTimeout(function(){snapLock=false;snapToSection()},420);
+  }
+  window.addEventListener('scroll',function(){
+    if(snapLock) return;
+    clearTimeout(snapTimer);
+    snapTimer=setTimeout(snapToSection,160);
+  },{passive:true});
+}
 window.addEventListener('message',function(e){
   var d=e.data||{};
   if(d.type==='acu3d-back') window.scrollTo(0,0);
@@ -106,4 +133,55 @@ window.addEventListener('message',function(e){
 });
 })();</script><script>(function(){function hide(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){var t=n.textContent.trim();if(t==='视窗显示模式'){var box=n.parentElement&&n.parentElement.parentElement;if(box)box.style.display='none'}}}new MutationObserver(hide).observe(document.documentElement,{childList:true,subtree:true});hide()})();</script><script>(function(){function pick(){var code=sessionStorage.getItem('acu3d-deep-point');if(!code)return;var input=document.querySelector('input[placeholder*="搜索穴位"]');if(!input){setTimeout(pick,150);return}sessionStorage.removeItem('acu3d-deep-point');code=code.replace('-','');var setter=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;setter.call(input,code);input.dispatchEvent(new Event('input',{bubbles:true}));setTimeout(function(){var opt=document.querySelector('#search-acupoints-listbox [role="option"]');if(opt)opt.click()},550)}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',function(){setTimeout(pick,300)}):setTimeout(pick,300)})();</script>
 <!-- 来源声明：3D 组件、模型与穴位知识库结构源自「本草笔记」(thetcm.org) 的《3D 针灸铜人经络图谱》；本站（观颐斋 acuherb.xyz）在其基础上做了图标替换、简繁精简、剧院模式修复与全屏适配，作为独立学习工具发布。感谢原作者公开分享。 -->
-<details id="local-credit"><summary>来源</summary><div>3D 组件与穴位数据源自 <a href="https://thetcm.org/cn/tools/3d-acupuncture/" target="_blank" rel="noopener">本草笔记 · 3D 针灸铜人</a>；本站为独立适配版本。</div></details></body></html>
+<details id="local-credit"><summary>来源</summary><div>3D 组件与穴位数据源自 <a href="https://thetcm.org/cn/tools/3d-acupuncture/" target="_blank" rel="noopener">本草笔记 · 3D 针灸铜人</a>；本站为独立适配版本。</div></details><style id="local-toolbar-mobile">
+#acu-toolbar-toggle{display:none}
+@media (max-width:640px){
+  #acu-toolbar-toggle{position:absolute;top:8px;left:8px;z-index:60;display:inline-flex;align-items:center;gap:5px;padding:6px 10px;border:1px solid var(--sl-color-gray-5,#d4d4d4);border-radius:999px;background:var(--sl-color-bg-nav,#fff);color:var(--sl-color-gray-2,#666);font:12px/1.2 system-ui,sans-serif;box-shadow:0 2px 10px #0002;cursor:pointer;pointer-events:auto;-webkit-tap-highlight-color:transparent}
+  #acu-toolbar-toggle svg{width:14px;height:14px;flex:none}
+  body.acu-tools-open #acu-toolbar-toggle{opacity:0;pointer-events:none}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]{flex-wrap:nowrap!important;gap:6px!important;padding:8px!important;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s ease,transform .18s ease,visibility .18s}
+  body.acu-tools-open div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]{opacity:1;visibility:visible;transform:none}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]>div[class*="w-64"]{width:auto!important;flex:0 0 auto!important;max-width:38vw}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]>div[class*="w-64"]>button{padding:8px 9px!important;border-radius:10px!important;gap:5px!important}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]>div[class*="w-64"]>button span{font-size:11px!important}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]>div[class*="w-64"] [role="listbox"]{width:min(78vw,320px)!important;max-width:calc(100vw - 24px)!important}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]>div[class*="w-full"]{width:auto!important;flex:1 1 auto!important;min-width:0;gap:5px!important}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]>div[class*="w-full"]>div[class*="flex-1"]{flex:1 1 0!important;min-width:0}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]>div[class*="w-full"]>div[class*="flex-1"]>div{height:34px!important;padding:0 8px!important;gap:6px!important;border-radius:9px!important}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"] input{font-size:11px!important}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]>div[class*="w-full"]>button,div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"] #local-theme-toggle button{padding:7px!important;border-radius:9px!important;min-width:32px;min-height:32px;height:34px!important;width:34px!important}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"] [role="listbox"]{max-width:calc(100vw - 24px)!important}
+}
+@media (max-width:360px){
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]>div[class*="w-64"]{max-width:33vw}
+  div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]>div[class*="w-full"]>div[class*="flex-1"]>div>svg{display:none}
+}
+</style><script>(function(){
+  var sel='div[class*="pointer-events-none"][class*="z-30"][class*="inset-x-0"]',btn=null,timer=null;
+  function setOpen(o){
+    document.body.classList.toggle('acu-tools-open',!!o);
+    if(btn){btn.setAttribute('aria-expanded',o?'true':'false');var s=btn.querySelector('span');if(s)s.textContent=o?'收起':'工具'}
+    clearTimeout(timer);
+    if(o)timer=setTimeout(function(){setOpen(false)},8000);
+  }
+  function bump(){if(document.body.classList.contains('acu-tools-open')){clearTimeout(timer);timer=setTimeout(function(){setOpen(false)},8000)}}
+  function init(){
+    var bar=document.querySelector(sel);
+    if(!bar){setTimeout(init,120);return}
+    if(document.getElementById('acu-toolbar-toggle'))return;
+    btn=document.createElement('button');btn.id='acu-toolbar-toggle';btn.type='button';
+    btn.setAttribute('aria-label','展开经络与搜索工具');btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>工具</span>';
+    btn.addEventListener('click',function(e){e.stopPropagation();setOpen(!document.body.classList.contains('acu-tools-open'))});
+    bar.parentElement.appendChild(btn);
+    ['pointerdown','input','keydown'].forEach(function(t){bar.addEventListener(t,bump,true)});
+    document.addEventListener('click',function(e){
+      if(!document.body.classList.contains('acu-tools-open'))return;
+      if(e.target&&e.target.closest&&(e.target.closest('#acu-toolbar-toggle')||e.target.closest(sel)))return;
+      setOpen(false);
+    },true);
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')setOpen(false)});
+    window.addEventListener('resize',function(){if(window.innerWidth>640)setOpen(false)});
+  }
+  document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init();
+})();</script></body></html>
