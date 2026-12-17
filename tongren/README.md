@@ -27,27 +27,40 @@
 
 ```
 .
-├── index.html                  # 唯一入口（简体）
+├── index.html                  # 唯一入口（简体，已适配 /tongren/ 子路径）
 ├── favicon.svg / favicon.ico / apple-touch-icon.png
 ├── _astro/                     # 构建产物：JS 分包与 Starlight 样式
 ├── models/                     # tcm_human.gltf + tcm_human.bin（Draco 压缩模型）
 ├── draco/gltf/                 # Draco 解码器（js/wasm）
-├── kb/acupuncture/             # 简体穴位知识库（444 个穴位页 + 分类索引）
-└── api/search-cn.json          # 原作遗留的全站搜索索引（当前页面未引用）
+└── kb/acupuncture/             # 简体穴位知识库（444 个穴位页 + 分类索引）
 ```
 
 ## 本地运行与部署
 
-本包是**已构建的静态产物**，所有资源使用站点根绝对路径（`/\_astro/`、`/kb/`、`/models/`、`/draco/`），因此**必须从站点根目录提供服务**，不能放到子目录后直接双击打开。
+本包是**已构建的静态产物**，不能双击 `index.html` 直接打开，必须经 HTTP 服务访问。
+
+### 部署到 Hugo 博客的 `/tongren/` 子路径（当前状态）
+
+本目录已放在博客的 `static/tongren/`，并完成了子路径适配：所有原本指向站点根的绝对路径都已加上 `/tongren` 前缀，涉及：
+
+- `index.html`：`/_astro/*`、`/favicon.*`、`/apple-touch-icon.png` → `/tongren/...`；`astro-island` 的 `component-url`/`renderer-url` 同样已加前缀。
+- `_astro/AcupunctureViewer3D.*.js`：模型 `/models/tcm_human.gltf`、解码器 `/draco/gltf/`、加载图标 `/favicon.svg` → 加 `/tongren` 前缀。
+- `_astro/LoadingSpinner.*.js`：加载图标 `src` → `/tongren/favicon.svg`。
+- `index.html` 中知识库 iframe 的 `base` 变量自动取当前路径前缀（`/tongren`），`kbRoot` 保持 `/kb/acupuncture`，两者拼出 `/tongren/kb/acupuncture/...`。**注意不要给 `kbRoot` 再加 `/tongren`，否则会出现 `/tongren/tongren/` 重复前缀。**
+- `kb/*/index.html` 的样式用相对路径 `../../../_astro/...`，在子路径下自动解析为 `/tongren/_astro/...`，无需改动。
+
+访问地址：`https://acuherb.xyz/tongren/`
+
+### 本地预览
 
 ```bash
-# 本地预览
-cd 本目录
+# 模拟博客路径：在 static/ 目录起服务
+cd /home/debian/acuherb-blog/static
 python3 -m http.server 8080
-# 浏览器打开 http://localhost:8080/
+# 浏览器打开 http://localhost:8080/tongren/
 ```
 
-部署到博客时，将本目录内容上传到目标站点的根路径（或与博客约定一致的静态目录，并保证上述绝对路径可访问）。若博客把工具挂在子路径下，需要同步改写 `index.html` 与所有 `kb/*/index.html` 中的绝对路径，否则资源会 404。
+> 若把本目录单独放到站点根提供服务，则需要把上述 `/tongren` 前缀全部去掉（即恢复为根目录版本）。工作区中的原始副本 `/home/debian/下载/3D针灸铜人-完整/` 即为根目录版本，可直接使用。
 
 ## 使用说明
 
@@ -83,7 +96,6 @@ python3 -m http.server 8080
 ## 发布前建议
 
 - `index.html` 中的 `canonical`、`og:url` 与 JSON-LD 里的 `url`/`@id` 目前仍指向原作 `thetcm.org`。正式以独立作品发布到 `acuherb.xyz` 前，建议替换为博客实际工具页地址，避免搜索引擎把权重判给原站。
-- `api/search-cn.json` 与 `TelescopeSearch`/`oramaSearch` 相关 JS 是当前页面未使用的遗留搜索资源，可按需清理（删除前请确认博客其他页面未复用）。
 - 本工具中的腧穴定位、刺灸法等内容仅供中医学习参考，不构成医疗建议；临床操作请遵循专业医师指导。
 
 ## 许可
