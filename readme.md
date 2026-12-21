@@ -2,13 +2,14 @@
 
 > 这里不仅是我研习中医经典的私人书斋，更是一处致力于 “观照经典以明医理，颐养身心以扶正气” 的清净之地。
 
-共计 1334 篇文章 by [Acuherb](https://acuherb.xyz/).
+共计 1335 篇文章 by [Acuherb](https://acuherb.xyz/).
 
 ## 2026
 
 <details open>
-<summary>共计 253 篇文章</summary>
+<summary>共计 254 篇文章</summary>
 
+- 12-21 [虚烦门二则](https://acuherb.xyz/posts/023-xufanmen/ "2026-12-21 10:00:00")
 - 12-20 [惊悸门二则](https://acuherb.xyz/posts/022-jingjimen/ "2026-12-20 10:00:00")
 - 12-19 [怔忡门三则](https://acuherb.xyz/posts/021-zhengchongmen/ "2026-12-19 11:00:00")
 - 12-18 [喘门四则](https://acuherb.xyz/posts/020-chuanmen/ "2026-12-18 10:00:00")
@@ -230,7 +231,7 @@
 - 03-17 [从十枣汤看控涎丹：一味之换，方义迥异](https://acuherb.xyz/posts/yihua-4-congshizaotangkankongxiandan/ "2026-03-17 08:20:52")
 - 03-16 [大医精诚：从孙思邈到倪海厦的千年医魂](https://acuherb.xyz/posts/yihua-3-dayijingcheng/ "2026-03-16 13:50:52")
 - 03-09 [中医诊病十问的含义——病是问出来的](https://acuherb.xyz/posts/yihua-2-zhenbingshiwen/ "2026-03-09 12:22:52")
-- 03-08 [中医问诊患者自述症状指南](https://acuherb.xyz/posts/1-%E4%B8%AD%E5%8C%BB%E9%97%AE%E8%AF%8A%E6%82%A3%E8%80%85%E8%87%AA%E8%BF%B0%E7%97%87%E7%8A%B6%E6%8C%87%E5%8D%97/ "2026-03-08 11:22:52")
+- 03-08 [中医问诊患者自述症状指南](https://acuherb.xyz/posts/yihua-1-wenzhen-zizhu/ "2026-03-08 11:22:52")
 - 01-28 [针灸常用口诀汇总](https://acuherb.xyz/posts/zhenjiu-7/ "2026-01-28 17:39:00")
 - 01-26 [寒热舒肝篇第八十一](https://acuherb.xyz/posts/waijing-81/ "2026-01-26 16:22:52")
 - 01-25 [移寒篇第八十](https://acuherb.xyz/posts/waijing-80/ "2026-01-25 11:25:52")
@@ -1221,7 +1222,7 @@
 - 05-18 [四十三、巴戟天](https://acuherb.xyz/posts/42-bajitian/ "2025-05-18 10:23:22")
 - 05-18 [四十二、石斛](https://acuherb.xyz/posts/42-shihu/ "2025-05-18 10:22:22")
 - 05-18 [四十一、细辛](https://acuherb.xyz/posts/41-xixin/ "2025-05-18 10:21:22")
-- 05-18 [四十、龙胆](https://acuherb.xyz/posts/%E6%9C%AC%E8%8D%89-40.%E9%BE%99%E8%83%86/ "2025-05-18 10:20:22")
+- 05-18 [四十、龙胆](https://acuherb.xyz/posts/40-longdan/ "2025-05-18 10:20:22")
 - 05-18 [三十九、远志](https://acuherb.xyz/posts/39-yuanzhi/ "2025-05-18 10:19:22")
 - 05-18 [三十八、泽泻](https://acuherb.xyz/posts/38-zexie/ "2025-05-18 10:18:22")
 - 05-18 [三十七、薏苡仁](https://acuherb.xyz/posts/37-yiyiren/ "2025-05-18 10:17:22")
