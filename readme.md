@@ -1338,7 +1338,7 @@
 - 02-22 [宝命全形论篇第二十五](https://acuherb.xyz/posts/suwen-25/ "2025-02-22 20:14:22")
 - 02-21 [血气形志篇第二十四](https://acuherb.xyz/posts/suwen-24/ "2025-02-21 20:14:22")
 - 02-19 [宣明五气篇第二十三](https://acuherb.xyz/posts/suwen-23/ "2025-02-19 20:14:22")
-- 02-18 [藏气法时论篇第二十二](https://acuherb.xyz/posts/suwen-22/ "2025-02-18 20:14:22")
+- 02-18 [脏气法时论篇第二十二](https://acuherb.xyz/posts/suwen-22/ "2025-02-18 20:14:22")
 - 02-17 [经脉别论篇第二十一](https://acuherb.xyz/posts/suwen-21/ "2025-02-17 20:14:22")
 - 02-16 [三部九候论篇第二十](https://acuherb.xyz/posts/suwen-20/ "2025-02-16 20:14:22")
 - 02-15 [玉机真藏论篇第十九](https://acuherb.xyz/posts/suwen-19/ "2025-02-15 20:14:22")
